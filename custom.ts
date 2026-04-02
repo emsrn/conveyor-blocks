@@ -118,10 +118,9 @@ namespace convoyeur {
     //%block="potentiometer %pin analog value"
     //% group='Sensors' color=#9fcca4
     export function potentiometer(pin: PinChoice): number {
-        if (pin=PinChoice.J2){
-            pin = pins.analogReadPin(AnalogPin.P2)
+        if (pin==PinChoice.J2){
         }
-        return pin;
+        return pins.analogReadPin(AnalogPin.P2); 
     }
 
 }
